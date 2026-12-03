@@ -1,0 +1,13 @@
+# Secrets / local config — never commit
+.env
+.env.*
+!.env.example
+
+# Dependencies / build output
+node_modules/
+dist/
+
+# Logs / OS / editor noise
+*.log
+.DS_Store
+__pycache__/
